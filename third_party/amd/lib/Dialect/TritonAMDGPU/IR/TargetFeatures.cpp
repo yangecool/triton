@@ -311,6 +311,8 @@ bool TargetFeatures::supportBitwidth32Elementwise() const {
   case ISAFamily::CDNA2:
   case ISAFamily::CDNA3:
   case ISAFamily::CDNA4:
+  case ISAFamily::RDNA3:
+  case ISAFamily::RDNA4:
   case ISAFamily::GFX1250:
     return true;
   default:
